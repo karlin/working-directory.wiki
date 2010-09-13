@@ -1,1 +1,3 @@
-Welcome to the working-directory wiki!
+Working Directory is also "hosted at SourceForge":http://sf.net/projects/workingdir.
+
+I'm pretty sure Working Directory isn't the most _efficient_ way to accomplish what it does. If you come up with a better one, please let me know!
