@@ -1,8 +1,8 @@
-Welcome to Working Directory! What follows is a quick introduction to the project.
+Welcome to Working Directory! This page is a quick introduction to the project.
 
-Here's a scenario:
+Imagine this scenario:
 
-Your project uses Java and Maven. That means the first useful bits of your code are buried somewhere like this:
+You are building software, and your project (named FooFoo) uses tools or libraries with strong conventions about where stuff goes. In this scenario, let's imagine you're using Java. This often means the useful bits of code are buried somewhere, like this:
 
 bc. /Users/capt.picard/work/FooFoo/src/main/java/org/foo
 
@@ -74,11 +74,11 @@ You can have as many schemes as you want, but each scheme only stores 10 directo
 
 Working Directory has many other features that you may start to use over time:
 
-* @wdenv@ stores the current scheme into similarily-named environment variables for easy use on the command-line for any purpose, like @cp@.
+* It automatically stores the current scheme into similarly-named environment variables for quick use on the command-line for any purpose, like @cp@.
 * Storing directories in slots doesn't require that you be in the directory. Just give a directory as a parameter to @wds[0-9]@ and it will store it instead of the current directory.
-* wd is cross-platform, written in Bash and Perl. I've used it heavily over the years on Windows+cygwin, Linux, OS X, and Solaris.
-* wd provides a bash-completion function for its schemes. @wdscheme [TAB][TAB]@ will list of all of your existing schemes.
+* wd is cross-platform, written in Bash and Zsh. I've personally used it heavily for over a decade on macOS, Linux, and Windows (cygwin, msys, WSL).
+* wd provides a completion function for its schemes, so @wdscheme [TAB][TAB]@ will list all of your existing schemes.
 * Since wd stores schemes and slots on disk, all of your terminals will share the same scheme, so there's no need to set the scheme every session. Storing a directory from one terminal makes it available in any other terminal.
-* You can also temporarily override the working scheme in a particular shell by just setting the value of the environment variable @WDSCHEME@. If this variable is set, it's used instead of the current scheme on disk.
+* You can also temporarily override the working scheme in a particular shell using the @-t@ option, e.g. @wdscheme -t tempscheme@
 
-Working Directory has been available for some years and gets constant daily use by its small community. Most people who've started using it never stop! Lately you can fetch the "source from github":http://github.com/karlin/working-directory or "download the latest stable release directly":http://github.com/downloads/karlin/working-directory/wd-1.12.tar.gz from the project's Downloads area.
+Working Directory has been available for some years and gets constant daily use by its small community. Most people who've started using it never stop! Lately you can fetch the "source from github":http://github.com/karlin/working-directory or "download the latest stable release directly":https://github.com/karlin/working-directory/releases.
